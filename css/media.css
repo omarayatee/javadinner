@@ -1,0 +1,48 @@
+@media (max-width: 992px) {
+  .recipe-card {
+    height: auto;
+    min-height: auto;
+  }
+
+  .recipe-card .row {
+    height: auto;
+  }
+
+  .col-lg-5 {
+    height: 400px;
+  }
+
+  .col-lg-7 {
+    height: auto;
+  }
+
+  .content-area {
+    height: auto;
+  }
+
+  .tab-content-wrapper {
+    max-height: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .content-area {
+    padding: 1.5rem;
+  }
+
+  .recipe-title {
+    font-size: 1.75rem;
+  }
+
+  .btn-area {
+    padding: 1rem 1.5rem;
+  }
+
+  .tab-content-wrapper {
+    max-height: 350px;
+  }
+
+  .try-another-btn {
+    width: 45%;
+  }
+}
